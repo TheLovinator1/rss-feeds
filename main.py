@@ -10,6 +10,7 @@ from typing import TYPE_CHECKING
 from typing import cast
 
 from loguru import logger
+from markdown_it import MarkdownIt
 
 from amd.csv_logger import append_keys_data_to_csv
 from amd.image_downloader import ImageDownloader
@@ -20,6 +21,23 @@ if TYPE_CHECKING:
     from amd.models import PromotionItem
     from amd.models import PromotionsResponse
     from feed_generator import FeedItem
+
+
+_MARKDOWN_RENDERER: MarkdownIt = MarkdownIt("commonmark", {"html": True}).enable("strikethrough").enable("table")
+_FORM_SHORTCODE_RE: re.Pattern[str] = re.compile(r"\[form\b[^\]]*\]", re.IGNORECASE)
+
+
+def render_promotion_content(content: str) -> str:
+    """Render mixed Markdown/HTML promotion content as valid HTML.
+
+    Args:
+        content: Raw promotion content from the AMD API.
+
+    Returns:
+        HTML content with form shortcodes removed and Markdown converted.
+    """
+    content = _FORM_SHORTCODE_RE.sub("", content)
+    return _MARKDOWN_RENDERER.render(content).strip()
 
 
 def extract_last_build_date(rss_content: str) -> datetime | None:
@@ -73,8 +91,8 @@ def build_amd_promotion_description(item: FeedItem) -> str:
     # Cast to PromotionItem to access AMD-specific fields
     promo: PromotionItem = cast("PromotionItem", item)
 
-    # Escape HTML content to prevent malformed XML
-    content: str = html.escape(promo.content)
+    # The API returns a mix of Markdown and HTML, so render it before inserting it into the feed.
+    content: str = render_promotion_content(promo.content)
 
     # Build description with optional thumbnail, content, and availability
     description_parts: list[str] = []
@@ -86,12 +104,15 @@ def build_amd_promotion_description(item: FeedItem) -> str:
 
     # Main content
     description_parts.extend((
-        f"<p>{content}</p>",
+        content,
         f"<p><strong>Platform:</strong> {html.escape(promo.platform)} | <strong>Developer:</strong> {html.escape(promo.developer)}</p>",
     ))
 
     # Action links section
     links: list[str] = [f'<a href="https://www.amdgaming.com/promotions/{html.escape(promo.slug)}">Claim</a>']
+
+    if promo.game_website_url:
+        links.append(f'<a href="{html.escape(promo.game_website_url)}">About</a>')
 
     if promo.youtube_url:
         links.append(f'<a href="{html.escape(promo.youtube_url)}">Trailer</a>')

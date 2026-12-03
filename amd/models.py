@@ -7,6 +7,13 @@ from pydantic import BaseModel
 from pydantic import Field
 
 
+class StatRequirement(BaseModel):
+    """Minimum AMD Gaming account stat required to claim a promotion."""
+
+    min_points: int = Field(alias="minPoints", description="Minimum stat points required")
+    stat_id: str = Field(alias="statId", description="Stat identifier (for example INT, STR, or CHR)")
+
+
 class PromotionItem(BaseModel):
     """A single promotion/giveaway item from AMD Gaming.
 
@@ -29,6 +36,13 @@ class PromotionItem(BaseModel):
     featured: bool = Field(description="Whether this promotion is featured/highlighted")
     keys_available: int = Field(alias="keysAvailable", description="Number of game keys remaining")
     max_keys_per_ip: int = Field(alias="maxKeysPerIp", description="Key claim limit per IP address")
+    require_connected_account: bool = Field(alias="requireConnectedAccount", default=False, description="Whether an AMD Gaming account must be connected")
+    stat_requirements: list[StatRequirement] = Field(
+        alias="statRequirements",
+        default_factory=list,
+        description="Account stats required to claim the promotion",
+    )
+    header_image_url: str | None = Field(alias="headerImageUrl", default=None, description="Optional wide header image URL")
     created_at: int = Field(alias="createdAt", description="Unix timestamp of creation")
     updated_at: int = Field(alias="updatedAt", description="Unix timestamp of last update")
     redemption_instructions: str = Field(alias="redemptionInstructions", description="HTML instructions for key redemption")
@@ -52,7 +66,7 @@ class PromotionItem(BaseModel):
     @property
     def feed_link(self) -> str:
         """URL link for the feed item."""
-        return self.game_website_url
+        return f"https://www.amdgaming.com/promotions/{self.slug}"
 
     @property
     def feed_pub_date(self) -> datetime:
