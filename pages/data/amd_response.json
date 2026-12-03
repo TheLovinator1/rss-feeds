@@ -1,11 +1,105 @@
 {
     "cursor": {
         "gsi4_pk": "GIVEAWAY_STATUS#active",
-        "gsi4_sk": "DELETED#false#UPDATED_AT#1783351288#ID#20f6096b-4434-43b5-ace2-5039feecca7c",
-        "pk": "20f6096b-4434-43b5-ace2-5039feecca7c",
+        "gsi4_sk": "DELETED#false#UPDATED_AT#1785354716#ID#03feb953-e08e-43e7-9e37-626235a20d4e",
+        "pk": "03feb953-e08e-43e7-9e37-626235a20d4e",
         "sk": "GIVEAWAY"
     },
     "items": [
+        {
+            "color": "#88ef51",
+            "consumerId": "00418eb5-78ae-4cd6-b146-735bad4a0ef9",
+            "content": "<h1>GOALS</h1>\r\n<h2>AMD ADVANCE KIT GIVEAWAY</h2>\r\n\r\n⚽ **GOALS** is a fast-paced, multiplayer football game built for players who want skill to decide the outcome. With responsive gameplay, competitive online matches, and a player-first approach, every pass, tackle, and goal puts your abilities to the test!\r\n\r\nGrab your **AMD Advance Kit** now and hit the pitch powered up in style!",
+            "createdAt": 1783351445,
+            "deleted": false,
+            "developer": "GOALS",
+            "featured": false,
+            "gameWebsiteUrl": "https://playgoals.com/en",
+            "id": "42ad924d-9743-4978-b034-d87ad0ddfc05",
+            "keysAvailable": 4257,
+            "maxKeysPerIp": 2,
+            "platform": "Steam",
+            "redemptionInstructions": "<ol>\r\n<li>Copy your key from this page, or find it again in<a href=\"https://www.amdgaming.com/rewards\"> My Loot.</a></li>\r\n<li><a href=\"https://playgoals.com/\">Head to PlayGoals.com to create your account and sign in.</a></li>\r\n<li>After creating and linking your preferred platform, head to your Account Settings on PlayGoals.com and click \"Redeem Code\" on the left side.</li>\r\n<li>GGs and have fun!</li>\r\n</ol>",
+            "requireConnectedAccount": true,
+            "slug": "goals-kit-giveaway",
+            "statRequirements": [],
+            "status": "active",
+            "tags": "sports,free-to-play,soccer,futbol,multiplayer",
+            "thumbnailImageUrl": "https://d178rirzmwqq72.cloudfront.net/85264286-9002-443a-9342-bddc3c2af369/giveaway_uploads/20260706/thumbnail-5f63d638-527a-4c1d-bc05-41d8132c8f38.jpg",
+            "title": "GOALS Kit Giveaway",
+            "updatedAt": 1796327283,
+            "youtubeUrl": "https://www.youtube.com/watch?v=HhWcPucUWK4"
+        },
+        {
+            "color": "#5865F2",
+            "consumerId": "00418eb5-78ae-4cd6-b146-735bad4a0ef9",
+            "content": "# Discord Nitro Giveaway\r\n\r\nBig games. Big reveals. Big celebrations! The Game Awards 2026 are bringing the gamers everywhere together, and AMD Gaming is joining the excitement with a **Discord Nitro giveaway for new Nitro subscribers!**\r\n\r\n**Get 1-month of Discord Nitro on us!**\r\n\r\nUnlock a world of premium perks on Discord with Nitro. Experience perks such as HD streaming, custom emojis anywhere, personalized profiles, larger file uploads, and more! Learn more [here.](https://support.discord.com/hc/en-us/articles/115000435108-What-are-Nitro-Nitro-Basic)\r\n\r\n**Level up your Discord experience and keep the celebration going long after the awards are over!**\r\n\r\n-------\r\n\r\n## Unlock a Discord Nitro Code!\r\n\r\nReady to upgrade your Discord experience? To claim your Nitro code, you'll need to meet both stat requirements on AMD Gaming: **5 Intellect (INT)** and **2 Strength (STR)**.\r\n\r\n**Here's how to earn the required stats:**\r\n- **5 Intellect (INT):** Complete activities on the [Mission Board](https://www.amdgaming.com/missions) to earn Intellect or answer the Discord Trivia question below to earn all 5 Intellect points! \r\n- **2 Strength (STR):** Earn 1 Strength Point each day you log in to AMD Gaming. New Members will earn **1 Strength Point** when they [create an account](https://www.amdgaming.com/create-account) and log in. Come back the next day to earn your 2nd Strength Point to unlock this giveaway! Track your progress on the [Mission Board](https://www.amdgaming.com/missions) or on your Profile!\r\n\r\n<small>*Disclaimer: Users who have had an active Nitro subscription or Nitro trial in the last 12 months are not eligible to redeem this Nitro promotion.*</small>\r\n\r\n-------------\r\n\r\n**Note: If you're redeeming this Nitro promo link in the Discord Gift Inventory, enter only your unique 24-digit code from the Nitro promotion link in the following format: XXXX-XXXX-XXXX-XXXX-XXXX-XXXX**\r\n\r\n-------------\r\n\r\n[form usage_id=66d9a15c-75dd-41f5-9aac-5413e854a7c5]",
+            "createdAt": 1796240361,
+            "deleted": false,
+            "developer": "Discord",
+            "featured": true,
+            "gameWebsiteUrl": "https://discord.com/nitro",
+            "id": "5c6da1df-9c47-4849-9e02-dc542f305688",
+            "keysAvailable": 59753,
+            "maxKeysPerIp": 2,
+            "platform": "Discord",
+            "redemptionInstructions": "Redeem your code by copying and pasting the URL into your browser and follow the on screen instructions.",
+            "requireConnectedAccount": false,
+            "slug": "discord-nitro",
+            "statRequirements": [
+                {
+                    "minPoints": 5,
+                    "statId": "INT"
+                },
+                {
+                    "minPoints": 2,
+                    "statId": "STR"
+                }
+            ],
+            "status": "active",
+            "tags": "discord,nitro,promo,code",
+            "thumbnailImageUrl": "https://d178rirzmwqq72.cloudfront.net/85264286-9002-443a-9342-bddc3c2af369/giveaway_uploads/20261202/thumbnail-6ba330e5-b75f-4ef4-ab21-667328977f43.jpg",
+            "title": "Discord Nitro Giveaway",
+            "updatedAt": 1796327129,
+            "youtubeUrl": "https://www.youtube.com/watch?v=I60jYfyRu_0"
+        },
+        {
+            "color": "#7bba2b",
+            "consumerId": "00418eb5-78ae-4cd6-b146-735bad4a0ef9",
+            "content": "# Very Safe Dino Park\r\n## Playtest Key Giveaway\r\n\r\n**Very Safe Dino Park 🦖 - Guaranteed Playtest Entry!**\r\n**Playtest closes Monday (12/7) @ 5pm GMT // 9am PST!** \r\n\r\n**Very Safe Dino Park** is a chaotic 1 to 4 player dinosaur park sim where feeding the dinos, cleaning the mess, and surviving the chaos are all part of the job. Get an early taste of the prehistoric pandemonium with this exclusive playtest opportunity!\r\n\r\n<ul>\r\n  <li>Build and manage your own dinosaur theme park in chaotic 1 to 4 player co-op</li>\r\n  <li>Feed, tranquilize, and contain unpredictable dinosaurs before they turn guests into snacks</li>\r\n  <li>Manage ticket sales, merchandise, park maintenance, and essential power systems</li>\r\n  <li>Expand your park with new dinosaurs, custom enclosures, facilities, and automated systems</li>\r\n</ul>\r\n\r\nKeep the guests happy, the dinosaurs fed, and the fences powered. What could possibly go wrong? 🦖",
+            "createdAt": 1796141687,
+            "deleted": false,
+            "developer": "Panic Stations",
+            "featured": true,
+            "gameWebsiteUrl": "https://www.panicstations.com/very-safe-dino-park",
+            "id": "552806b7-fae9-4d4c-a7f0-67a229d9a376",
+            "keysAvailable": 2004,
+            "maxKeysPerIp": 2,
+            "platform": "Steam",
+            "redemptionInstructions": "<ol>\r\n<li>Copy your key from this page, or find it again in<a href=\"https://www.amdgaming.com/rewards\"> My Loot.</a></li>\r\n<li><a href=\"steam://open/activateproduct\">Open your Steam client, click \"Games\" in the top menu and choose  \"Activate a Product on Steam…\"</a></li>\r\n<li>Follow the on-screen instructions and insert your key.</li>\r\n<li>GGs and have fun!</li>\r\n</ol>",
+            "requireConnectedAccount": true,
+            "slug": "very-safe-dino-park",
+            "statRequirements": [
+                {
+                    "minPoints": 12,
+                    "statId": "INT"
+                },
+                {
+                    "minPoints": 8,
+                    "statId": "STR"
+                },
+                {
+                    "minPoints": 5,
+                    "statId": "CHR"
+                }
+            ],
+            "status": "active",
+            "tags": "co-op,simulator,management,dark comedy,crafting",
+            "thumbnailImageUrl": "https://d178rirzmwqq72.cloudfront.net/85264286-9002-443a-9342-bddc3c2af369/giveaway_uploads/20261201/thumbnail-8a6a8559-89f4-45bc-bac9-5410a9276fd2.jpg",
+            "title": "Very Safe Dino Park - Playtest Access",
+            "updatedAt": 1796327042,
+            "youtubeUrl": "https://www.youtube.com/watch?v=_t1GbrNiQuw"
+        },
         {
             "color": "#f7bd3d",
             "consumerId": "00418eb5-78ae-4cd6-b146-735bad4a0ef9",
@@ -118,7 +212,7 @@
             "featured": true,
             "gameWebsiteUrl": "https://wargaming.net/en/games/wows",
             "id": "93dbf8c8-d73f-495e-9b1e-b702791fe8ae",
-            "keysAvailable": 5686,
+            "keysAvailable": 5671,
             "maxKeysPerIp": 2,
             "platform": "Wargaming Game Center",
             "redemptionInstructions": "<ol>\r\n<li>Copy your bonus code/key from this page, or find it again in<a href=\"https://www.amdgaming.com/rewards\"> My Loot.</a></li>\r\n<li><a href=\"https://wo.ws/47zMMSV\">Go to the Official World of Warships Website</a> and input your unique code in the provided field.</li>\r\n<li>Create or Log into your Wargaming.net account.</li>\r\n<li>Start up World of Warships through the WGC launcher to receive your goodies!</li>\r\n<li>GGs and have fun!</li>\r\n</ol>",
@@ -407,75 +501,6 @@
             "title": "Biped 2 Giveaway",
             "updatedAt": 1785354716,
             "youtubeUrl": "https://youtu.be/9d1TnYnp7hM"
-        },
-        {
-            "color": "#dbb701",
-            "consumerId": "00418eb5-78ae-4cd6-b146-735bad4a0ef9",
-            "content": "<h1>Curse of the Sea Rats</h1>\r\n<h2>Game Key Giveaway!</h2>\r\n\r\nEmbark on an epic, hand-animated, ‘ratoidvania’ adventure, where your crew has been turned into rats by a pirate witch! Explore a rich non-linear world, enjoy fun action platforming, face challenging bosses, and unlock unique abilities - either alone or in local co-op!",
-            "createdAt": 1783957479,
-            "deleted": false,
-            "developer": "PQube",
-            "featured": false,
-            "gameWebsiteUrl": "https://pqube.co.uk/",
-            "id": "070947d9-9a2b-49e4-8d3d-aec19e5bdedc",
-            "keysAvailable": 0,
-            "maxKeysPerIp": 2,
-            "platform": "Steam",
-            "redemptionInstructions": "<ol>\r\n<li>Copy your key from this page, or find it again in<a href=\"https://www.amdgaming.com/rewards\"> My Loot.</a></li>\r\n<li><a href=\"steam://open/activateproduct\">Open your Steam client, click \"Games\" in the top menu and choose  \"Activate a Product on Steam…\"</a></li>\r\n<li>Follow the on-screen instructions and insert your key.</li>\r\n<li>GGs and have fun!</li>\r\n</ol>",
-            "requireConnectedAccount": true,
-            "slug": "curse-of-the-sea-rats-giveaway",
-            "status": "active",
-            "tags": "story rich,action,co-op,RPG",
-            "thumbnailImageUrl": "https://d178rirzmwqq72.cloudfront.net/85264286-9002-443a-9342-bddc3c2af369/giveaway_uploads/20260713/thumbnail-96d9f8eb-5f33-4082-b3a2-83261e10df32.jpg",
-            "title": "Curse of the Sea Rats Giveaway",
-            "updatedAt": 1784654297,
-            "youtubeUrl": "https://youtu.be/iPZwoGoNOkA?si=O6rmWDGSltVXg65X"
-        },
-        {
-            "color": "#88ef51",
-            "consumerId": "00418eb5-78ae-4cd6-b146-735bad4a0ef9",
-            "content": "<h1>GOALS</h1>\r\n<h2>AMD ADVANCE KIT GIVEAWAY</h2>\r\n\r\n⚽ **GOALS** is a fast-paced, multiplayer football game built for players who want skill to decide the outcome. With responsive gameplay, competitive online matches, and a player-first approach, every pass, tackle, and goal puts your abilities to the test!\r\n\r\nGrab your **AMD Advance Kit** now and hit the pitch powered up in style!",
-            "createdAt": 1783351445,
-            "deleted": false,
-            "developer": "GOALS",
-            "featured": true,
-            "gameWebsiteUrl": "https://playgoals.com/en",
-            "id": "42ad924d-9743-4978-b034-d87ad0ddfc05",
-            "keysAvailable": 4259,
-            "maxKeysPerIp": 2,
-            "platform": "Steam",
-            "redemptionInstructions": "<ol>\r\n<li>Copy your key from this page, or find it again in<a href=\"https://www.amdgaming.com/rewards\"> My Loot.</a></li>\r\n<li><a href=\"https://playgoals.com/\">Head to PlayGoals.com to create your account and sign in.</a></li>\r\n<li>After creating and linking your preferred platform, head to your Account Settings on PlayGoals.com and click \"Redeem Code\" on the left side.</li>\r\n<li>GGs and have fun!</li>\r\n</ol>",
-            "requireConnectedAccount": true,
-            "slug": "goals-kit-giveaway",
-            "status": "active",
-            "tags": "sports,free-to-play,soccer,futbol,multiplayer",
-            "thumbnailImageUrl": "https://d178rirzmwqq72.cloudfront.net/85264286-9002-443a-9342-bddc3c2af369/giveaway_uploads/20260706/thumbnail-5f63d638-527a-4c1d-bc05-41d8132c8f38.jpg",
-            "title": "GOALS Kit Giveaway",
-            "updatedAt": 1783362842,
-            "youtubeUrl": "https://www.youtube.com/watch?v=HhWcPucUWK4"
-        },
-        {
-            "color": "#df63c3",
-            "consumerId": "00418eb5-78ae-4cd6-b146-735bad4a0ef9",
-            "content": "<h1>Arcade Spirits</h1>\r\n<h2> Game Key Giveaway</h2>\r\n\r\n***Arcade Spirits*** is a heartwarming visual novel set in an alternate timeline where the arcade scene never faded away. Step into your new job at the Funplex, meet an unforgettable cast of gamers and creators, shape your own personality through meaningful choices, and discover friendships—or romance—along the way.\r\n\r\n<ul>\r\n<li>Experience a world where arcades still reign supreme!</li>\r\n<li>Build friendships or pursue romance with a diverse cast of characters!</li>\r\n<li>Customize your character with extensive appearance and pronoun options!</li>\r\n<li>Shape your story through meaningful dialogue and personality choices!</li>\r\n<li>Discover multiple story paths and endings with every playthrough!</li>\r\n</ul>\r\n\r\n**Will you find your high score... or your player two? 🎮❤️**",
-            "createdAt": 1782918908,
-            "deleted": false,
-            "developer": "PQube",
-            "featured": false,
-            "gameWebsiteUrl": "https://pqube.co.uk/",
-            "id": "20f6096b-4434-43b5-ace2-5039feecca7c",
-            "keysAvailable": 0,
-            "maxKeysPerIp": 2,
-            "platform": "Steam",
-            "redemptionInstructions": "<ol>\r\n<li>Copy your key from this page, or find it again in<a href=\"https://www.amdgaming.com/rewards\"> My Loot.</a></li>\r\n<li><a href=\"steam://open/activateproduct\">Open your Steam client, click \"Games\" in the top menu and choose  \"Activate a Product on Steam…\"</a></li>\r\n<li>Follow the on-screen instructions and insert your key.</li>\r\n<li>GGs and have fun!</li>\r\n</ol>",
-            "requireConnectedAccount": true,
-            "slug": "arcade-spirits-giveaway",
-            "status": "active",
-            "tags": "cute,dating sim,LGBQ+,visual novel",
-            "thumbnailImageUrl": "https://d178rirzmwqq72.cloudfront.net/85264286-9002-443a-9342-bddc3c2af369/giveaway_uploads/20260701/thumbnail-d136baca-07f7-45ef-8bc4-c51d6db83624.jpg",
-            "title": "Arcade Spirits Giveaway",
-            "updatedAt": 1783351288,
-            "youtubeUrl": "https://youtu.be/30CSMAP-w5g?si=hGlQJotjDwu8TjrN"
         }
     ]
 }
