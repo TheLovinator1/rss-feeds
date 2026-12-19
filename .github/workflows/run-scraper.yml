@@ -48,7 +48,7 @@ jobs:
         run: git add -A
 
       - name: Run pre-commit hooks (fix)
-        uses: j178/prek-action@v3.1.1
+        uses: j178/prek-action@v3.1.2
         continue-on-error: true
         with:
           extra-args: "--all-files"
@@ -57,7 +57,7 @@ jobs:
         run: git add -A
 
       - name: Run pre-commit hooks (verify)
-        uses: j178/prek-action@v3.1.1
+        uses: j178/prek-action@v3.1.2
         with:
           extra-args: "--all-files"
 
